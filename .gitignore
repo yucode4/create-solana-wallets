@@ -2,11 +2,3 @@ node_modules
 dist
 
 .env
-
-unwanted
-
-hello
-
-hi
-
-another
