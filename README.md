@@ -1,4 +1,4 @@
-# Solana Wallet Generator with API
+# Solana Wallet Generator
 
 This project generates Solana wallets and keypairs with specific patterns and provides REST API endpoints to retrieve them.
 
