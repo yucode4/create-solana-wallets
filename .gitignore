@@ -3,10 +3,4 @@ dist
 
 .env
 
-unwanted
-
-hello
-
-hi
-
-another
+*.txt
